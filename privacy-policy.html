@@ -29,6 +29,7 @@
     <li><strong>Pr&eacute;f&eacute;rences :</strong> genres de films, plateformes de streaming, langue, pays &mdash; utilis&eacute;s pour personnaliser vos recommandations.</li>
     <li><strong>Notes de films :</strong> vos choix &laquo; A voir &raquo;, &laquo; Aim&eacute; &raquo;, &laquo; Pas aim&eacute; &raquo; stock&eacute;s pour alimenter vos listes et l'algorithme.</li>
     <li><strong>Donn&eacute;es d'utilisation anonymis&eacute;es :</strong> &eacute;v&eacute;nements analytics (vues d'&eacute;cran, interactions) avec un identifiant anonyme hash&eacute; (SHA-256). Aucune donn&eacute;e personnelle identifiable. Ces statistiques (PostHog) ne sont collect&eacute;es qu'avec votre consentement.</li>
+    <li><strong>Mesure de nos publicit&eacute;s (TikTok) :</strong> si vous avez consenti, l'application utilise le SDK TikTok Business pour savoir si une publicit&eacute; TikTok a men&eacute; &agrave; l'installation de l'app. TikTok re&ccedil;oit alors des informations techniques sur l'appareil et l'installation (notamment l'identifiant publicitaire Google, l'adresse IP, la version de l'app et du syst&egrave;me) ainsi que deux &eacute;v&eacute;nements&nbsp;: la fin de l'onboarding et la souscription d'un abonnement. Nous ne lui transmettons aucune donn&eacute;e de compte ni de contenu (notes, listes, amis).</li>
     <li><strong>Achats et abonnements :</strong> g&eacute;r&eacute;s via Google Play et RevenueCat, qui re&ccedil;oit votre identifiant d'utilisateur anonyme et l'&eacute;tat de votre abonnement. FlikPik ne stocke aucune donn&eacute;e de paiement.</li>
     <li><strong>Rapports de plantage et notifications :</strong> Firebase Crashlytics (rapports techniques anonymes) et Firebase Cloud Messaging (jeton d'appareil pour les notifications push, si vous les autorisez).</li>
   </ul>
@@ -49,12 +50,13 @@
     <li>Firebase (Google) pour l'authentification</li>
     <li>Supabase (AWS EU) pour les donn&eacute;es applicatives</li>
     <li>PostHog pour les statistiques d'usage (avec votre consentement)</li>
+    <li>TikTok pour la mesure de nos publicit&eacute;s (avec votre consentement)</li>
     <li>RevenueCat pour la gestion des abonnements</li>
   </ul>
   <p>Toutes les communications sont chiffr&eacute;es en transit (HTTPS/TLS). L'acc&egrave;s aux donn&eacute;es est restreint par des politiques de s&eacute;curit&eacute; au niveau des lignes (RLS).</p>
 
   <h2>5. Publicit&eacute;s</h2>
-  <p>L'application affiche des publicit&eacute;s interstitielles via Google AdMob pour les utilisateurs gratuits. Un message de consentement (Google UMP) s'affiche si la r&eacute;glementation l'exige&nbsp;; sans consentement, aucune publicit&eacute; personnalis&eacute;e n'est diffus&eacute;e et les statistiques d'usage sont d&eacute;sactiv&eacute;es. Google peut collecter des identifiants publicitaires (GAID) conform&eacute;ment &agrave; sa propre politique de confidentialit&eacute;. Les utilisateurs Premium ne voient aucune publicit&eacute;.</p>
+  <p>L'application affiche des publicit&eacute;s interstitielles via Google AdMob pour les utilisateurs gratuits. Un message de consentement (Google UMP) s'affiche si la r&eacute;glementation l'exige&nbsp;; sans consentement, aucune publicit&eacute; personnalis&eacute;e n'est diffus&eacute;e et les statistiques d'usage et la mesure publicitaire TikTok sont d&eacute;sactiv&eacute;es. Google peut collecter des identifiants publicitaires (GAID) conform&eacute;ment &agrave; sa propre politique de confidentialit&eacute;. Les utilisateurs Premium ne voient aucune publicit&eacute;. Si vous avez consenti, le SDK TikTok mesure aussi l'efficacit&eacute; de nos campagnes sur TikTok&nbsp;; sans consentement, il n'est pas lanc&eacute;. TikTok traite ces donn&eacute;es selon sa propre politique de confidentialit&eacute;.</p>
 
   <h2>6. Donn&eacute;es des enfants</h2>
   <p>FlikPik n'est pas destin&eacute; aux enfants de moins de 13 ans. Nous ne collectons pas sciemment de donn&eacute;es d'enfants.</p>
